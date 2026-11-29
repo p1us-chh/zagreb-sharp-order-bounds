@@ -1,0 +1,15 @@
+__pycache__/
+lean/.lake/
+*.py[cod]
+.venv/
+.ruff_cache/
+.pytest_cache/
+build/
+search-local.json
+*.aux
+*.log
+*.out
+*.toc
+*.fls
+*.fdb_latexmk
+*.synctex.gz

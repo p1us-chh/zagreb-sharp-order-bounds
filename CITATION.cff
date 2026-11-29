@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "Please cite the research manuscript when using these results and this repository when reusing its certificates or code."
+type: software
+title: "Sharp order bounds for bipartite and bridgeless Zagreb counterexamples"
+authors:
+  - given-names: Haohe
+    family-names: Chen
+license: MIT
+keywords:
+  - Zagreb indices
+  - chemical graph theory
+  - extremal graph theory
+  - bipartite graphs
+  - graph connectivity
+preferred-citation:
+  type: unpublished
+  title: "Sharp order bounds for bipartite and bridgeless Zagreb counterexamples"
+  authors:
+    - given-names: Haohe
+      family-names: Chen
+  year: 2026

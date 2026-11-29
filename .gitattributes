@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.edges -text
+*.pdf binary
+archive/phase2/** -text
+lean/lake-manifest.json -text

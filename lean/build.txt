@@ -1,0 +1,31 @@
+✔ [2608/2650] Built ZagrebLean.PairIdentity (5.9s)
+✔ [2610/2650] Built ZagrebLean.Defs (6.0s)
+✔ [2612/2650] Built ZagrebLean.Target (6.7s)
+✔ [2614/2650] Built ZagrebLean.ListGraphs (6.7s)
+✔ [2616/2650] Built ZagrebLean.SanityCheck (6.7s)
+✔ [2618/2650] Built ZagrebLean.CountingTools (6.8s)
+✔ [2620/2650] Built ZagrebLean.Arithmetic (8.4s)
+✔ [2622/2650] Built ZagrebLean.Trees (6.9s)
+✔ [2624/2650] Built ZagrebLean.Profile (7.0s)
+✔ [2626/2650] Built ZagrebLean.Minimization (11s)
+✔ [2628/2650] Built ZagrebLean.WitnessTools (7.3s)
+✔ [2630/2650] Built ZagrebLean.Cuts (7.7s)
+✔ [2632/2650] Built ZagrebLean.Colors (10s)
+✔ [2634/2650] Built ZagrebLean.LowerBounds (9.4s)
+✔ [2636/2650] Built ZagrebLean.Witness46 (63s)
+✔ [2638/2650] Built ZagrebLean.Witness62 (63s)
+✔ [2640/2650] Built ZagrebLean.Witness73 (63s)
+✔ [2642/2650] Built ZagrebLean.Witness87 (63s)
+✔ [2644/2650] Built ZagrebLean.Witness93 (64s)
+ℹ [2646/2650] Built ZagrebLean.Proof (6.1s)
+info: ZagrebLean/Proof.lean:49:0: 'Zagreb.connected_min_ge_46' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ZagrebLean/Proof.lean:50:0: 'Zagreb.order46_has_bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ZagrebLean/Proof.lean:51:0: 'Zagreb.bridgeless_min_ge_62' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ZagrebLean/Proof.lean:52:0: 'Zagreb.order62_has_cut_vertex' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ZagrebLean/Proof.lean:53:0: 'Zagreb.bipartite_min_ge_73' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ZagrebLean/Proof.lean:54:0: 'Zagreb.order73_bipartite_has_bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ZagrebLean/Proof.lean:55:0: 'Zagreb.biconnected_min_ge_87' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ZagrebLean/Proof.lean:56:0: 'Zagreb.bridgeless_bipartite_min_ge_93' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ZagrebLean/Proof.lean:57:0: 'Zagreb.five_sharp_witnesses' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [2648/2650] Built ZagrebLean (6.0s)
+Build completed successfully (2650 jobs).
