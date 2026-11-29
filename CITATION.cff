@@ -5,6 +5,9 @@ title: "Sharp order bounds for bipartite and bridgeless Zagreb counterexamples"
 authors:
   - given-names: Haohe
     family-names: Chen
+version: "v1.0.0"
+date-released: "2026-11-29"
+doi: "10.5281/zenodo.24661969"
 license: MIT
 repository-code: "https://github.com/p1us-chh/zagreb-sharp-order-bounds"
 url: "https://github.com/p1us-chh/zagreb-sharp-order-bounds"

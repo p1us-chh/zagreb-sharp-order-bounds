@@ -2,6 +2,8 @@
 
 Haohe Chen
 
+[![v1.0.0 DOI 10.5281/zenodo.24661969](https://zenodo.org/badge/DOI/10.5281/zenodo.24661969.svg)](https://doi.org/10.5281/zenodo.24661969)
+
 For a finite connected simple graph with minimum degree 2 and maximum degree 5, put $D=mM_1-nM_2$. A strict counterexample has $D>0$. The smallest bipartite example has **73 vertices**, and a planar bipartite example exists at **every order from 73**. Requiring a bipartite graph to survive deletion of any edge raises the minimum to **93**.
 
 [Research manuscript](proofs/manuscript.md) · [Review PDF](proofs/manuscript.pdf) · [Self-contained TeX source](proofs/manuscript.tex) · [简体中文](README_zh.md) · [Priority record](proofs/priority.md)
@@ -60,6 +62,21 @@ The infinite planar bipartite construction joins an odd cycle of hubs, whose par
 ## Relation to previous work
 
 Ghalavand posed the general order question. Husain obtained the sharp connected threshold 46, its first profile, and all general orders from 46. Husain's supplementary report records the order-46 bridge and older switch-based upper bounds at 115 and eventually 127. Schubr gives the planar spectrum from 46 and an explicit bridge decomposition of the first extremizers. The sharp subclass boundaries and sharp planar bipartite spectrum above were not found in the three specified sources. The priority record distinguishes earlier implications from the theorems explicitly stated there. [Ghalavand](https://doi.org/10.46793/match.96-2.04725) · [Husain project and supplement](https://github.com/adnanrh/experiment-004-zagreb-indices/tree/d370bd622922b91a90ff863e8030bc0ef8907127) · [Schubr manuscript](https://research.luminaryoddities.org/counting-smallest-counterexamples-zagreb-index-inequality/v/1/files/Zagreb_Inequality_Smallest_Counterexamples.pdf)
+
+## Cite the software release
+
+Chen, H. (2026). *Sharp order bounds for bipartite and bridgeless Zagreb counterexamples* (v1.0.0) [Computer software]. Zenodo. [DOI 10.5281/zenodo.24661969](https://doi.org/10.5281/zenodo.24661969)
+
+~~~bibtex
+@software{chen2026zagreb,
+  author    = {Chen, Haohe},
+  title     = {Sharp order bounds for bipartite and bridgeless {Zagreb} counterexamples},
+  year      = {2026},
+  version   = {v1.0.0},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.24661969}
+}
+~~~
 
 ## Repository
 

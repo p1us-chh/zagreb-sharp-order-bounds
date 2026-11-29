@@ -2,6 +2,8 @@
 
 Haohe Chen
 
+[![v1.0.0 的 DOI 10.5281/zenodo.24661969](https://zenodo.org/badge/DOI/10.5281/zenodo.24661969.svg)](https://doi.org/10.5281/zenodo.24661969)
+
 研究对象为有限连通简单无向图，且 $\delta=2,\ \Delta=5$。记 $M_1=\sum_v d(v)^2$、$M_2=\sum_{uv\in E}d(u)d(v)$、$D=mM_1-nM_2$。全文只把 $D>0$ 计作违反。最小二部反例为 **73 阶**，从 73 起的每一个整数阶数都有平面二部反例。对二部图再要求无桥或 2-顶点连通，最小阶数同为 **93**。
 
 [完整英文证明](proofs/manuscript.md) · [审稿 PDF](proofs/manuscript.pdf) · [独立 TeX 源码](proofs/manuscript.tex) · [英文主页](README.md) · [逐项文献核查](proofs/priority.md)
@@ -61,6 +63,21 @@ uv run scripts/verify_all.py --file build/graph111.edges
 独立验证器先检查连续顶点编号、自环、重边和连通性，再重算度、边型及 Zagreb 指数。每一条边和每一个顶点都实际删除并检验余图连通性，并与桥、割点算法交叉核对。二部见证附实际染色及两侧度计数，其余见证附奇圈。平面性附顺时针邻点表、面数及欧拉等式核验。共检查 47 份图、6,387 次删边、4,330 次删点。[逐阶搜索数据](witnesses/search.json) · [逐图原始验证与嵌入证书](witnesses/verification.json)
 
 原始边表位于 [witnesses/](witnesses/)，程序位于 [scripts/](scripts/)，旧阶段八份文件原样归档在 [archive/phase2/](archive/phase2/)。原有 46、73 阶边表字节级保留。研究稿和优先权记录位于 [proofs/](proofs/)。装有 pdfLaTeX 时，可用 `uv run scripts/typeset.py` 从 Markdown 重新排出 TeX 和 PDF。仓库引用与许可见 [CITATION.cff](CITATION.cff) 和 [MIT](LICENSE)。
+
+## 引用软件版本
+
+Chen, H. (2026). *Sharp order bounds for bipartite and bridgeless Zagreb counterexamples* (v1.0.0) [计算机软件]. Zenodo. [DOI 10.5281/zenodo.24661969](https://doi.org/10.5281/zenodo.24661969)
+
+~~~bibtex
+@software{chen2026zagreb,
+  author    = {Chen, Haohe},
+  title     = {Sharp order bounds for bipartite and bridgeless {Zagreb} counterexamples},
+  year      = {2026},
+  version   = {v1.0.0},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.24661969}
+}
+~~~
 
 ## 文献范围与优先权
 
