@@ -6,6 +6,8 @@ authors:
   - given-names: Haohe
     family-names: Chen
 license: MIT
+repository-code: "https://github.com/p1us-chh/zagreb-sharp-order-bounds"
+url: "https://github.com/p1us-chh/zagreb-sharp-order-bounds"
 keywords:
   - Zagreb indices
   - chemical graph theory

@@ -152,11 +152,13 @@ In items 1–4, the triples $(a,b,c)$ are respectively $(1,0,0),(0,2,2),(2,0,0),
 
 For $u=3,\ v=8+t$ we obtain $n=73+2t,\ D=2+3t$. For $u=2,\ v=12+t$ we obtain $n=74+2t,\ D=2+2t$. Both gaps are positive for all integers $t\ge0$. The two progressions cover every $n\ge73$. Together with Proposition 3.1 this proves Theorem 1.2, including the sharp least eventual threshold $N_0=73$. Propositions 3.1–4.4 give Theorems 1.1 and 1.3. $\square$
 
-## 5. Reproducibility
+## 5. Reproducibility and formal verification
 
 The preceding lower bounds use only the cases displayed in Sections 2–3. A first Python enumeration fixes integral degree counts and fills all ten edge cells, pruning by the optimal unrestricted pairing of remaining stubs in opposite degree order. A second enumerates the eight exceptional multiplicities under Lemma 2.1, then $x,y$, and constructs feasible color rows independently. Both enforce degree divisibility, simple-graph capacities and cuts in the quotient by degree, or by color and degree. Candidate biconnectivity additionally checks deletion of any quotient class consisting of a single vertex. These are necessary filters. Existence at each claimed boundary follows from the explicit graphs.
 
 At every order from 6 through 115 the two searches agree in all seven columns, including every entry of each sorted list of ten-cell tables, its length and its digest. A separate verifier reads the original edge pairs, rejects repeated pairs or loops, deletes each edge and each vertex in turn, checks a coloring or an odd cycle, and traverses every face of a planar rotation system. There are 47 labelled witnesses, including all 43 orders from 73 through 115. The two progressions in Proposition 4.4 prove the infinite assertion.
+
+In addition, all five sharp lower bounds (46, 62, 73, 87 and 93), the three boundary separation theorems of Theorem 1.3, and the five corresponding sharp finite witnesses (including vertex biconnectivity at 87 and 93) are formally verified in Lean 4 (version 4.36.0) against mathlib. Every lower-bound theorem is quantified over arbitrary finite vertex types and uses only the standard axioms (`propext`, `Classical.choice`, `Quot.sound`); planarity and the infinite spectrum of Theorem 1.2 remain proved in Section 4 above. All scripts, labelled edge lists, Lean 4 proofs and replay instructions are publicly available at [https://github.com/p1us-chh/zagreb-sharp-order-bounds](https://github.com/p1us-chh/zagreb-sharp-order-bounds).
 
 ## References
 
